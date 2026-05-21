@@ -1,0 +1,95 @@
+2026-05-21 00:14:15 | INFO     | app | Initializing database...
+2026-05-21 00:14:15 | INFO     | app | Switching to view: login
+2026-05-21 00:14:22 | INFO     | app | Authentication attempt for user: admin
+2026-05-21 00:14:22 | INFO     | app | User admin authenticated successfully
+2026-05-21 00:14:22 | INFO     | app | Switching to view: dashboard
+2026-05-21 00:18:29 | INFO     | app | Initializing database...
+2026-05-21 00:18:29 | INFO     | app | UI_TRANSITION: login
+2026-05-21 00:18:39 | INFO     | app | Authentication attempt for user: admin
+2026-05-21 00:18:39 | INFO     | app | User admin authenticated successfully
+2026-05-21 00:18:39 | INFO     | app | UI_TRANSITION: dashboard
+2026-05-21 00:18:43 | INFO     | app | UI_TRANSITION: admin
+2026-05-21 00:18:48 | INFO     | app | UI_TRANSITION: dashboard
+2026-05-21 00:18:50 | INFO     | app | UI_TRANSITION: admin
+2026-05-21 00:18:55 | INFO     | app | UI_TRANSITION: dashboard
+2026-05-21 00:21:31 | INFO     | app | Initializing database...
+2026-05-21 00:21:31 | INFO     | app | UI_TRANSITION: login
+2026-05-21 00:21:57 | INFO     | app | Initializing database...
+2026-05-21 00:22:13 | INFO     | app | Authentication attempt for user: admin
+2026-05-21 00:22:13 | INFO     | app | User admin authenticated successfully
+2026-05-21 00:25:13 | INFO     | app | Initializing database...
+2026-05-21 00:25:18 | INFO     | app | Authentication attempt for user: admin
+2026-05-21 00:25:18 | INFO     | app | User admin authenticated successfully
+2026-05-21 00:26:31 | INFO     | app | Initializing database...
+2026-05-21 00:26:39 | INFO     | app | Authentication attempt for user: admin
+2026-05-21 00:26:39 | INFO     | app | User admin authenticated successfully
+2026-05-21 00:30:39 | INFO     | app | Initializing database...
+2026-05-21 00:30:44 | INFO     | app | Authentication attempt for user: admin
+2026-05-21 00:30:44 | INFO     | app | User admin authenticated successfully
+2026-05-21 00:31:49 | INFO     | app | Authentication attempt for user: alfa
+2026-05-21 00:31:49 | INFO     | app | User alfa authenticated successfully
+2026-05-21 00:32:09 | INFO     | app | User 3 attempting to reserve terrain 3 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:32:09 | INFO     | app | Reservation #5 created successfully for user 3
+2026-05-21 00:39:12 | INFO     | app | Initializing database...
+2026-05-21 00:39:22 | INFO     | app | Authentication attempt for user: admin
+2026-05-21 00:39:22 | INFO     | app | User admin authenticated successfully
+2026-05-21 00:40:13 | INFO     | app | Attempting to create user: sigma with role: player
+2026-05-21 00:40:13 | INFO     | app | Successfully created user: sigma (ID: 4)
+2026-05-21 00:40:21 | INFO     | app | Authentication attempt for user: sigma
+2026-05-21 00:40:21 | INFO     | app | User sigma authenticated successfully
+2026-05-21 00:41:30 | INFO     | app | User 4 attempting to reserve terrain 3 on 2026-05-21 at 7:00 for 2h
+2026-05-21 00:41:30 | INFO     | app | Reservation #6 created successfully for user 4
+2026-05-21 00:41:55 | INFO     | app | User 4 attempting to reserve terrain 3 on 2026-05-21 at 8:00 for 2h
+2026-05-21 00:41:55 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-21
+2026-05-21 00:42:21 | INFO     | app | User 4 attempting to reserve terrain 2 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:42:21 | INFO     | app | Reservation #7 created successfully for user 4
+2026-05-21 00:43:06 | INFO     | app | User 4 attempting to reserve terrain 2 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:43:06 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-21
+2026-05-21 00:43:14 | INFO     | app | User 4 attempting to reserve terrain 2 on 2026-05-21 at 20:00 for 2h
+2026-05-21 00:43:14 | INFO     | app | Reservation #8 created successfully for user 4
+2026-05-21 00:46:33 | INFO     | app | Initializing database...
+2026-05-21 00:46:41 | INFO     | app | Authentication attempt for user: admin
+2026-05-21 00:46:41 | INFO     | app | User admin authenticated successfully
+2026-05-21 00:46:58 | INFO     | app | Authentication attempt for user: sigma
+2026-05-21 00:46:59 | INFO     | app | User sigma authenticated successfully
+2026-05-21 00:47:15 | INFO     | app | User 4 attempting to reserve terrain 1 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:47:15 | INFO     | app | Reservation #9 created successfully for user 4
+2026-05-21 00:48:18 | INFO     | app | User 4 attempting to reserve terrain 3 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:48:18 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-21
+2026-05-21 00:48:44 | INFO     | app | Initializing database...
+2026-05-21 00:49:00 | INFO     | app | Authentication attempt for user: sigma
+2026-05-21 00:49:00 | INFO     | app | User sigma authenticated successfully
+2026-05-21 00:49:04 | INFO     | app | User 4 attempting to reserve terrain 3 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:49:04 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-21
+2026-05-21 00:51:36 | INFO     | app | Initializing database...
+2026-05-21 00:51:41 | INFO     | app | Authentication attempt for user: admin
+2026-05-21 00:51:41 | INFO     | app | User admin authenticated successfully
+2026-05-21 00:53:13 | INFO     | app | Authentication attempt for user: sigma
+2026-05-21 00:53:13 | INFO     | app | User sigma authenticated successfully
+2026-05-21 00:53:18 | INFO     | app | User 4 attempting to reserve terrain 3 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:53:18 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-21
+2026-05-21 00:53:26 | INFO     | app | User 4 attempting to reserve terrain 2 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:53:26 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-21
+2026-05-21 00:53:43 | INFO     | app | Initializing database...
+2026-05-21 00:53:51 | INFO     | app | Authentication attempt for user: sigma
+2026-05-21 00:53:51 | INFO     | app | User sigma authenticated successfully
+2026-05-21 00:53:55 | INFO     | app | User 4 attempting to reserve terrain 3 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:53:55 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-21
+2026-05-21 00:54:35 | INFO     | app | Initializing database...
+2026-05-21 00:54:42 | INFO     | app | Authentication attempt for user: sigma
+2026-05-21 00:54:42 | INFO     | app | User sigma authenticated successfully
+2026-05-21 00:54:45 | INFO     | app | User 4 attempting to reserve terrain 3 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:54:45 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-21
+2026-05-21 00:54:51 | INFO     | app | User 4 attempting to reserve terrain 1 on 2026-05-21 at 18:00 for 2h
+2026-05-21 00:54:51 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-21
+2026-05-21 00:54:54 | INFO     | app | User 4 attempting to reserve terrain 1 on 2026-05-22 at 18:00 for 2h
+2026-05-21 00:54:54 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-22
+2026-05-21 00:54:55 | INFO     | app | User 4 attempting to reserve terrain 1 on 2026-05-22 at 18:00 for 2h
+2026-05-21 00:54:55 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-22
+2026-05-21 00:54:56 | INFO     | app | User 4 attempting to reserve terrain 1 on 2026-05-22 at 18:00 for 2h
+2026-05-21 00:54:56 | WARNING  | app | Reservation failed for user 4: Time slot overlap on 2026-05-22
+2026-05-21 00:55:00 | INFO     | app | User 4 attempting to reserve terrain 1 on 2026-05-20 at 18:00 for 2h
+2026-05-21 00:55:00 | INFO     | app | Reservation #10 created successfully for user 4
+2026-05-21 01:02:03 | INFO     | app | Initialisation de la base de données...
+2026-05-21 01:02:12 | INFO     | app | Tentative d'authentification pour l'utilisateur : admin
+2026-05-21 01:02:12 | INFO     | app | Utilisateur admin authentifié avec succès
